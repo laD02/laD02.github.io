@@ -32,10 +32,11 @@
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap">
+<link rel="preload" href="fonts/Baloo2_500Medium.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  /* Self-hosted (no request to Google per visit): Baloo 2 from @expo-google-fonts/baloo-2, subset to Latin + Vietnamese. */
+  @font-face { font-family: 'Baloo 2'; font-weight: 500; font-display: swap; src: url(fonts/Baloo2_500Medium.woff2) format('woff2'); }
+  @font-face { font-family: 'Baloo 2'; font-weight: 800; font-display: swap; src: url(fonts/Baloo2_800ExtraBold.woff2) format('woff2'); }
   :root { --bg: #1a1442; --sky: #2a1f66; --panel: #2e2470; --text: #ffffff; --muted: #c8bef5; --accent: #19d3f0; --accent2: #22c7a9; }
   body { margin: 0; min-height: 100vh; background: linear-gradient(180deg, var(--sky), var(--bg)) fixed, var(--bg); color: var(--text); font: 500 17px/1.6 'Baloo 2', system-ui, sans-serif; }
   main { max-width: 640px; margin: 0 auto; padding: 48px 16px; text-align: center; }
@@ -65,8 +66,11 @@
       <li>Unlimited undo, hints that work offline</li>
       <li>Daily gifts, a 4-hour chest, set chests, free hints and streak shields</li>
       <li>A daily puzzle with streaks, a weekly challenge, three daily quests, the last 30 days to replay, an evening reminder</li>
-      <li>Coins for every first solve, a shop of 109 skins in eight categories, many of them animated, 18 achievements, best times, a result card to share</li>
-      <li>Plays offline, no account</li>
+      <li>Coins for every first solve, a shop of 150+ skins for your board and profile, many of them animated, achievements, best times, a result card to share</li>
+      <li>A weekend event, a 30-day season pass and a month calendar</li>
+      <li>Create and share your own levels</li>
+      <li>Online 1-on-1 matches against real players or friends, with ranks and a season leaderboard</li>
+      <li>Plays offline, no account (online play needs a connection)</li>
     </ul>
   </section>
 
@@ -78,8 +82,11 @@
       <li>Năm gói không giới hạn màn, từ Dễ tới Bậc thầy, có tường chắn và ô mũi tên một chiều ở các gói khó nhất</li>
       <li>Hoàn tác không giới hạn, gợi ý không cần mạng</li>
       <li>Quà mỗi ngày, rương 4 giờ, rương cuối chặng, gợi ý miễn phí và khiên giữ chuỗi</li>
-      <li>Thử thách mỗi ngày và mỗi tuần, nhiệm vụ hằng ngày, xu, cửa hàng 109 skin trong tám nhóm, nhiều món có chuyển động, 18 thành tích, kỷ lục thời gian</li>
-      <li>Chơi không cần mạng, không cần tài khoản</li>
+      <li>Thử thách mỗi ngày và mỗi tuần, nhiệm vụ hằng ngày, xu, cửa hàng hơn 150 skin cho bàn chơi và hồ sơ, nhiều món có chuyển động, thành tích, kỷ lục thời gian</li>
+      <li>Sự kiện cuối tuần, thẻ mùa 30 ngày và lịch tháng</li>
+      <li>Tự tạo và chia sẻ màn chơi</li>
+      <li>Đấu online 1-1 với người chơi thật hoặc bạn bè, có bậc hạng và bảng xếp hạng mùa</li>
+      <li>Chơi không cần mạng, không cần tài khoản (đấu online cần mạng)</li>
     </ul>
   </section>
 
