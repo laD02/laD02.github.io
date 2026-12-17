@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="171 171 682 682">
+<!-- Concept 4. Face-off: one ink-drop face split down an ink seam, orange against purple on an inverted ground, eyes glaring across. Tokens from src/theme/colors.ts. Foreground inside the 66% circle. -->
+<defs><clipPath id="L"><path d="M512,-20 C470,180 560,300 512,470 C470,620 560,760 512,1044 L-20,1044 L-20,-20 Z"/></clipPath><clipPath id="R"><path d="M512,-20 C470,180 560,300 512,470 C470,620 560,760 512,1044 L1044,1044 L1044,-20 Z"/></clipPath><radialGradient id="bgL" cx="0.3" cy="0.3" r="0.95"><stop offset="0" stop-color="#7A6BF0"/><stop offset="0.6" stop-color="#5B4BDB"/><stop offset="1" stop-color="#2A1E86"/></radialGradient><radialGradient id="bgR" cx="0.7" cy="0.3" r="0.95"><stop offset="0" stop-color="#FFC08A"/><stop offset="0.6" stop-color="#FF8A3D"/><stop offset="1" stop-color="#B04A0C"/></radialGradient><radialGradient id="hO" cx="0.35" cy="0.28" r="0.9"><stop offset="0" stop-color="#FFC08A"/><stop offset="0.6" stop-color="#FF8A3D"/><stop offset="1" stop-color="#C25A1A"/></radialGradient><radialGradient id="hP" cx="0.35" cy="0.28" r="0.9"><stop offset="0" stop-color="#8A7CF4"/><stop offset="0.6" stop-color="#5B4BDB"/><stop offset="1" stop-color="#3A2CA8"/></radialGradient><filter id="cH" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB"><feMerge result="g"><feMergeNode in="SourceGraphic"/></feMerge>
+<feGaussianBlur in="g" stdDeviation="16" result="sb"/><feOffset in="sb" dy="22" result="so"/>
+<feColorMatrix in="so" type="matrix" values="0 0 0 0 0.09 0 0 0 0 0.05 0 0 0 0 0.25 0 0 0 0.55 0" result="shadow"/>
+<feGaussianBlur in="g" stdDeviation="20" result="gb"/>
+<feOffset in="gb" dx="-18" dy="-24" result="o1"/><feComposite in="g" in2="o1" operator="out" result="r1"/>
+<feGaussianBlur in="r1" stdDeviation="12" result="r1b"/>
+<feColorMatrix in="r1b" type="matrix" values="0 0 0 0 0.05 0 0 0 0 0 0 0 0 0 0.18 0 0 0 0.5 0" result="sh"/>
+<feComposite in="sh" in2="g" operator="in" result="shIn"/>
+<feOffset in="gb" dx="14" dy="18" result="o2"/><feComposite in="g" in2="o2" operator="out" result="r2"/>
+<feGaussianBlur in="r2" stdDeviation="7" result="r2b"/>
+<feColorMatrix in="r2b" type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.5 0" result="li"/>
+<feComposite in="li" in2="g" operator="in" result="liIn"/>
+<feSpecularLighting in="gb" surfaceScale="9" specularConstant="0.6" specularExponent="26" lighting-color="#fff" result="sp"><fePointLight x="360" y="250" z="360"/></feSpecularLighting>
+<feComposite in="sp" in2="g" operator="in" result="spIn"/>
+<feMerge><feMergeNode in="shadow"/><feMergeNode in="g"/><feMergeNode in="shIn"/><feMergeNode in="liIn"/><feMergeNode in="spIn"/></feMerge></filter></defs>
+<g clip-path="url(#L)"><rect width="1024" height="1024" fill="url(#bgL)"/></g><g clip-path="url(#R)"><rect width="1024" height="1024" fill="url(#bgR)"/></g><g filter="url(#cH)"><g clip-path="url(#L)"><path d="M262,470 A250,250 0 0 1 762,470 L762,575 A210,210 0 0 1 552,785 L472,785 A210,210 0 0 1 262,575 Z" fill="url(#hO)"/></g><g clip-path="url(#R)"><path d="M262,470 A250,250 0 0 1 762,470 L762,575 A210,210 0 0 1 552,785 L472,785 A210,210 0 0 1 262,575 Z" fill="url(#hP)"/></g></g><ellipse cx="420" cy="488" rx="50" ry="60" fill="#fff"/><ellipse cx="440" cy="498" rx="27" ry="33" fill="#2C2366"/><circle cx="450" cy="486" r="10" fill="#fff"/><ellipse cx="604" cy="488" rx="50" ry="60" fill="#fff"/><ellipse cx="584" cy="498" rx="27" ry="33" fill="#2C2366"/><circle cx="594" cy="486" r="10" fill="#fff"/><path d="M352,414 L470,444" stroke="#2C2366" stroke-width="20" stroke-linecap="round"/><path d="M672,414 L554,444" stroke="#2C2366" stroke-width="20" stroke-linecap="round"/><path d="M440,600 Q512,646 584,600 Q584,640 512,650 Q440,640 440,600 Z" fill="#2C2366" stroke="#2C2366" stroke-width="10" stroke-linejoin="round"/>
+</svg>

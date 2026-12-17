@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Blotto: 1v1 Strategy Duel</title>
+<meta name="description" content="Privacy policy of Blotto, a 1v1 strategy game for Android: what the app and its online server keep, for how long, and how to delete it.">
+<link rel="canonical" href="https://lad02.github.io/blotto/privacy.html">
+<meta name="theme-color" content="#DDD4FA">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="48x48">
+<link rel="preload" href="fonts/Quicksand_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="./"><img src="icon.svg" width="40" height="40" alt="">Blotto</a>
+  <nav aria-label="Main">
+    <a href="./">Home</a>
+    <a href="#delete">Delete your data</a>
+    <a href="#vi" hreflang="vi" lang="vi">Tiếng Việt</a>
+  </nav>
+</header>
+
+<main id="main" class="doc">
+<!-- Every number here matches the code at the build, checked by scripts/site.test.ts: IDLE_ACCOUNT_MS and SEASON_REWARD_KEEP_MS
+     (server/src/db.ts), LETTER_KEEP_MS, LETTER_QUEUE_MS and LETTER_STEP_MS (src/features/online/rules.ts), STALE_ACTIVE_MS
+     (server/src/letters.ts). Idle pruning (db.ts pruneIdle) skips slow-match players; DELETE /v1/me (db.ts deletePlayer) leaves
+     running and finished slow-match rows (letters.ts forgetLetters). -->
+<article class="card" lang="en">
+  <h1>Blotto Privacy Policy</h1>
+  <p class="meta">Last updated: 15 December 2026 · Applies to the Android app "Blotto: 1v1 Strategy Duel" (com.blotto.game)</p>
+  <p class="langs"><a href="#vi" hreflang="vi" lang="vi">Đọc bằng Tiếng Việt</a><a href="#delete">Delete your data</a></p>
+
+  <div class="summary">
+    <ul>
+      <li>Blotto has no sign-in. Your progress and settings stay on your phone.</li>
+      <li>Only after you start online play does the app create an anonymous player account on our online server: a random id and a generated name, never your real name or email.</li>
+      <li>The app shows ads from Google AdMob, sends usage statistics to Google Firebase Analytics after the consent step, and sells items through Google Play Billing.</li>
+      <li>You can delete your online account in the app at any time: Online → "Delete online data".</li>
+    </ul>
+  </div>
+  <p class="meta">Data controller: Le Hoang Games (individual developer), contact <a href="mailto:lehoang10112002@gmail.com">lehoang10112002@gmail.com</a>.</p>
+
+  <h2>Data stored on your phone</h2>
+  <p>The app keeps your game in its own storage on your phone: matches and puzzles played, your coins and the items you own or wear, quests, gifts, achievements, the season pass, whether you finished the tutorial, the prompts already shown, and your settings (sound, vibration, language, reminders). If you have played online, the same save holds your online player id and its secret key. We cannot see this data.</p>
+  <p>The save is part of Android's cloud backup (Auto Backup): if Google backup is on for your phone, Android backs it up to your Google account under Google's policies and restores it when you reinstall the app or move to a new phone. Your ad consent choice and Firebase's install id are not backed up, so a new phone asks again. Uninstalling the app, or clearing its storage in Android Settings, deletes everything on the phone.</p>
+
+  <h2>Online play</h2>
+  <p>The first time you open the Online page, it shows a short note on what our server keeps. Once you tap "Start", our online server (run on Cloudflare) creates a random player id and a secret key. The key stays on your phone; the server keeps only a hash of it. The server stores:</p>
+  <ul>
+    <li>a generated name (like "Inky Fox 4821", never your real name) and the hat you wear;</li>
+    <li>your ranked standing: tier, a hidden skill score used for matchmaking, wins, losses, draws, win streak and season;</li>
+    <li>for slow matches, a separate hidden skill score used for matchmaking, with the number of slow matches played;</li>
+    <li>for quick matches, a hidden skill score for each coin stake, used to pick a fitting rival, with the number of quick matches played at that stake; deleted with your account;</li>
+    <li>the results of your matches: the rival's account, the mode, the coin stake, the scores of each game and when it ended;</li>
+    <li>for slow matches: both players' names and hats, the moves played, the scores and the time each step is due;</li>
+    <li>room invites: who invited whom through a room link, the room code and the coins it paid;</li>
+    <li>ranked season rewards waiting to be claimed, and when you were last active.</li>
+  </ul>
+  <p>Your rival sees your generated name, hat and tier during a match; the leaderboard shows the top players' generated names and tiers. There is no chat, and no email, real name, contacts or location is collected. Cloudflare processes your IP address to route connections and to limit abuse, under Cloudflare's policies; our server does not store it.</p>
+  <p>On the first launch after each install, the app reads Google Play's install referrer once. It keeps only a room code, when you installed Blotto from a friend's room link, so it can open that room for you; otherwise it keeps nothing.</p>
+
+  <h2>Notifications</h2>
+  <p>Reminders (the daily puzzle and the chest) are off until you turn them on. They are scheduled on your phone by the app itself and nothing about them leaves the phone.</p>
+  <p>With reminders on and the notification permission granted, the app also sends your phone's push token (Firebase Cloud Messaging) and the app's language to our server, so it can tell you when it is your turn in a slow match or when one has ended. Turning reminders off in Settings deletes the token from the server. The message, which names your rival by their generated name, is delivered through Google's Firebase Cloud Messaging.</p>
+
+  <h2>Advertising (Google AdMob)</h2>
+  <p>Blotto uses Google AdMob to show ads: a banner, full-screen ads between matches and puzzles, and rewarded ads that you choose to watch. AdMob may collect your device's advertising ID, device information (model, OS version, language), your IP address (which may be used to estimate an approximate location), ad interactions and diagnostic data. Google processes this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see also <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+  <p>Consent is asked through Google's User Messaging Platform. In the European Economic Area, the UK and Switzerland you are asked before personalised ads and can change your choice at any time in Settings → "Ad privacy choices" (this row appears only where consent is required). The app uses Google Consent Mode: AdMob and Firebase Analytics start collecting only after the consent step, and ad storage, ad personalisation and statistics each follow your choice. You can reset or delete your advertising ID in Android Settings (Google → Ads).</p>
+
+  <h2>Usage statistics (Google Firebase Analytics)</h2>
+  <p>Firebase Analytics tells us how the game is used: match and puzzle results, when a match or puzzle is started and when it is left unfinished, tutorial steps, ads shown, tapped or failed, the product bought, online queue and match results, room links used, and errors the app hit. Each event is a name and a few values, sent with Firebase's random install id, your advertising ID and general device information (model, OS version, language, country estimated from the IP address). No name, email or account is sent. Collection is off until the consent step has finished and follows your choice afterwards. Google processes this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>In-app purchases (Google Play Billing)</h2>
+  <p>You can buy ad removal (rewarded ads you choose to watch stay), coin packs, a starter pack and the season pass. Payment is handled entirely by Google Play Billing: we never receive your card or payment details. The app keeps on your phone what you own and the tokens of purchases already paid, so nothing is paid twice, and sends the name of the product bought to Firebase Analytics. Settings → "Restore purchases" brings back what Google Play holds for your account. Google Play may also show its rating dialog or offer an app update; Google handles both, and the app never learns what you wrote.</p>
+
+  <h2>How long we keep online data</h2>
+  <ul>
+    <li>An online account that never played a ranked match and has no slow-match history is deleted after 30 days without any activity (no sign-in, no match).</li>
+    <li>Every other account (one that played ranked or slow matches) is kept until you delete it in the app or by email.</li>
+    <li>A finished slow match is deleted 7 days after it ends; a slow-match search that found no one is dropped after 3 days; a slow match that stops moving is removed after 24 days at most.</li>
+    <li>An unclaimed ranked season reward is dropped after 90 days.</li>
+    <li>Results of all live matches already played (ranked, quick and friend matches) stay in your rivals' history, but no longer point to any account once yours is deleted. Slow matches follow the limits above.</li>
+  </ul>
+  <p>These clean-ups run once a day on the server.</p>
+
+  <h2 id="delete">Delete your data</h2>
+  <div class="callout">
+    <p><b>In the app:</b> open Online → "Delete online data" → Delete. Removed from the server at once: your account (name, hat, ranked standing, skill scores), push token, invites, rewards, season rewards and any slow-match search. Coins and progress on your phone stay.</p>
+  </div>
+  <p><b>What stays for a while:</b> slow matches you are part of keep their record (both players' ids, generated names, hats, moves and scores). A match still running goes on without you: each step you miss runs out after 24 hours, so it ends within about a week, and it is deleted 7 days after it ends; one that stops moving is removed after 24 days at most. Results of all live matches (ranked, quick and friend matches) stay in your rivals' history but no longer point to any account.</p>
+  <p><b>By email:</b> if you can no longer open the app, write to <a href="mailto:lehoang10112002@gmail.com">lehoang10112002@gmail.com</a> with your online name as shown on the Online page. We delete the account within 30 days and reply when it is done.</p>
+  <p><b>On your phone:</b> uninstall the app, or clear its storage in Android Settings.</p>
+
+  <h2>Children</h2>
+  <p>Blotto is not directed at children under 13 and does not knowingly collect data from children. If you believe a child has created an online account, write to us and we will delete it.</p>
+
+  <h2>Changes</h2>
+  <p>When this policy changes, the date at the top changes with it.</p>
+
+  <h2>Contact</h2>
+  <p>Privacy questions: <a href="mailto:lehoang10112002@gmail.com">lehoang10112002@gmail.com</a></p>
+</article>
+
+<article class="card" id="vi" lang="vi">
+  <h1>Chính sách quyền riêng tư của Blotto</h1>
+  <p class="meta">Cập nhật: 15/12/2026 · Áp dụng cho ứng dụng Android "Blotto: Game Đấu Trí 2 Người" (com.blotto.game)</p>
+  <p class="langs"><a href="#top" hreflang="en" lang="en">Read in English</a><a href="#vi-delete">Xoá dữ liệu</a></p>
+
+  <div class="summary">
+    <ul>
+      <li>Blotto không cần đăng nhập. Tiến độ và cài đặt nằm trên máy của bạn.</li>
+      <li>Chỉ khi bạn bắt đầu chơi online, ứng dụng mới tạo một tài khoản ẩn danh trên máy chủ đấu online của chúng tôi: một mã ngẫu nhiên và một tên tự sinh, không bao giờ là tên thật hay email.</li>
+      <li>Ứng dụng hiện quảng cáo Google AdMob, gửi thống kê sử dụng cho Google Firebase Analytics sau bước hỏi đồng ý, và bán vật phẩm qua Google Play Billing.</li>
+      <li>Bạn xoá được tài khoản online ngay trong ứng dụng: Trực tuyến → "Xoá dữ liệu online".</li>
+    </ul>
+  </div>
+  <p class="meta">Bên kiểm soát dữ liệu: Le Hoang Games (nhà phát triển cá nhân), liên hệ <a href="mailto:lehoang10112002@gmail.com">lehoang10112002@gmail.com</a>.</p>
+
+  <h2>Dữ liệu lưu trên máy</h2>
+  <p>Ứng dụng lưu ván chơi trong bộ nhớ riêng trên máy bạn: các trận và câu đố đã chơi, số xu và các món bạn sở hữu hoặc đang dùng, nhiệm vụ, quà, thành tựu, thẻ mùa, việc bạn đã học xong hướng dẫn hay chưa, các lời nhắc đã hiện, và cài đặt (âm thanh, rung, ngôn ngữ, nhắc nhở). Nếu bạn đã chơi online, bản lưu này giữ thêm mã người chơi online và khoá bí mật của nó. Chúng tôi không xem được dữ liệu này.</p>
+  <p>Bản lưu nằm trong bản sao lưu đám mây của Android (Auto Backup): nếu sao lưu Google đang bật, Android sao lưu nó vào tài khoản Google của bạn theo chính sách của Google và khôi phục khi bạn cài lại hoặc đổi máy. Lựa chọn đồng ý quảng cáo và mã cài đặt của Firebase không được sao lưu, nên máy mới sẽ hỏi lại. Gỡ ứng dụng, hoặc xoá bộ nhớ của nó trong Cài đặt Android, sẽ xoá mọi thứ trên máy.</p>
+
+  <h2>Đấu online</h2>
+  <p>Lần đầu bạn mở trang Trực tuyến, trang hiện một ghi chú ngắn về những gì máy chủ lưu. Khi bạn bấm "Bắt đầu", máy chủ đấu online của chúng tôi (chạy trên Cloudflare) tạo một mã người chơi ngẫu nhiên và một khoá bí mật. Khoá chỉ nằm trên máy bạn; máy chủ chỉ giữ bản băm của nó. Máy chủ lưu:</p>
+  <ul>
+    <li>tên tự sinh (ví dụ "Inky Fox 4821", không phải tên thật) và chiếc mũ bạn đội;</li>
+    <li>thứ hạng xếp hạng: bậc, điểm trình độ ẩn dùng để ghép trận, số trận thắng, thua, hoà, chuỗi thắng và mùa;</li>
+    <li>với Đấu thư, một điểm trình độ ẩn riêng dùng để ghép trận, kèm số trận Đấu thư đã chơi;</li>
+    <li>với Đấu ngay, một điểm trình độ ẩn cho từng mức xu cược, dùng để chọn đối thủ phù hợp, kèm số trận Đấu ngay đã chơi ở mức đó; bị xoá cùng tài khoản;</li>
+    <li>kết quả các trận: tài khoản đối thủ, chế độ, số xu cược, điểm từng ván và thời điểm kết thúc;</li>
+    <li>với Đấu thư: tên và mũ của hai bên, các nước đã đi, điểm số và hạn của từng bước;</li>
+    <li>lời mời vào phòng: ai mời ai qua link phòng, mã phòng và số xu đã thưởng;</li>
+    <li>phần thưởng mùa xếp hạng chưa nhận, và lần cuối bạn hoạt động.</li>
+  </ul>
+  <p>Đối thủ thấy tên tự sinh, mũ và bậc của bạn trong trận; bảng xếp hạng hiện tên tự sinh và bậc của những người dẫn đầu. Không có chat, không thu email, tên thật, danh bạ hay vị trí. Cloudflare xử lý địa chỉ IP của bạn để chuyển kết nối và chống lạm dụng, theo chính sách của Cloudflare; máy chủ của chúng tôi không lưu IP.</p>
+  <p>Ở lần mở đầu tiên sau mỗi lần cài, ứng dụng đọc mã giới thiệu cài đặt (install referrer) của Google Play một lần. Ứng dụng chỉ giữ mã phòng, khi bạn cài Blotto từ link phòng của bạn bè, để mở phòng đó cho bạn; nếu không thì không giữ gì.</p>
+
+  <h2>Thông báo</h2>
+  <p>Nhắc nhở (câu đố hằng ngày và rương) tắt cho tới khi bạn bật. Chính ứng dụng hẹn chúng trên máy và không có gì về chúng rời khỏi điện thoại.</p>
+  <p>Khi nhắc nhở đang bật và bạn đã cho phép thông báo, ứng dụng gửi thêm mã nhận thông báo đẩy của máy (Firebase Cloud Messaging) và ngôn ngữ của ứng dụng lên máy chủ, để báo khi tới lượt bạn trong một trận Đấu thư hoặc khi trận kết thúc. Tắt nhắc nhở trong Cài đặt sẽ xoá mã đó khỏi máy chủ. Tin nhắn, có ghi tên tự sinh của đối thủ, được gửi qua Firebase Cloud Messaging của Google.</p>
+
+  <h2>Quảng cáo (Google AdMob)</h2>
+  <p>Blotto dùng Google AdMob để hiện quảng cáo: banner, quảng cáo toàn màn hình giữa các trận và câu đố, và quảng cáo có thưởng do bạn tự chọn xem. AdMob có thể thu thập mã quảng cáo của thiết bị, thông tin thiết bị (kiểu máy, phiên bản hệ điều hành, ngôn ngữ), địa chỉ IP (có thể dùng để ước lượng vị trí gần đúng), tương tác với quảng cáo và dữ liệu chẩn đoán. Google xử lý dữ liệu này theo <a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a>; xem thêm <a href="https://policies.google.com/technologies/partner-sites?hl=vi">cách Google dùng dữ liệu từ ứng dụng dùng dịch vụ của Google</a>.</p>
+  <p>Việc hỏi đồng ý dùng Nền tảng nhắn tin người dùng (UMP) của Google. Ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thụy Sĩ, bạn được hỏi trước khi có quảng cáo cá nhân hoá và đổi được lựa chọn bất cứ lúc nào tại Cài đặt → "Lựa chọn quảng cáo" (dòng này chỉ hiện ở nơi cần hỏi đồng ý). Ứng dụng dùng Chế độ đồng ý của Google (Consent Mode): AdMob và Firebase Analytics chỉ bắt đầu thu thập sau bước hỏi đồng ý, và việc lưu dữ liệu quảng cáo, cá nhân hoá quảng cáo, thống kê đều theo đúng lựa chọn của bạn. Bạn đặt lại hoặc xoá được mã quảng cáo trong Cài đặt Android (Google → Quảng cáo).</p>
+
+  <h2>Thống kê sử dụng (Google Firebase Analytics)</h2>
+  <p>Firebase Analytics cho chúng tôi biết game được chơi ra sao: kết quả trận và câu đố, lúc bắt đầu một trận hoặc câu đố và lúc bỏ dở giữa chừng, các bước hướng dẫn, quảng cáo đã hiện, được bấm hoặc bị lỗi, món đã mua, kết quả chờ ghép và trận online, link phòng đã dùng, và các lỗi ứng dụng gặp. Mỗi sự kiện là một cái tên và vài giá trị, gửi kèm mã cài đặt ngẫu nhiên của Firebase, mã quảng cáo và thông tin thiết bị chung (kiểu máy, phiên bản hệ điều hành, ngôn ngữ, quốc gia ước lượng từ IP). Không gửi tên, email hay tài khoản. Việc thu thập tắt cho tới khi xong bước hỏi đồng ý và sau đó theo lựa chọn của bạn. Google xử lý dữ liệu này theo <a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a>.</p>
+
+  <h2>Mua trong ứng dụng (Google Play Billing)</h2>
+  <p>Bạn có thể mua gói bỏ quảng cáo (quảng cáo có thưởng do bạn tự chọn vẫn còn), gói xu, gói khởi đầu và thẻ mùa. Việc thanh toán do Google Play Billing xử lý hoàn toàn: chúng tôi không nhận thông tin thẻ hay thanh toán của bạn. Ứng dụng lưu trên máy những món bạn sở hữu và mã các giao dịch đã nhận, để không cộng hai lần, và gửi tên món đã mua cho Firebase Analytics. Cài đặt → "Khôi phục giao dịch" lấy lại những gì Google Play giữ cho tài khoản của bạn. Google Play cũng có thể hiện hộp đánh giá hoặc đề nghị cập nhật ứng dụng; Google xử lý cả hai, ứng dụng không biết bạn đã viết gì.</p>
+
+  <h2>Thời gian lưu dữ liệu online</h2>
+  <ul>
+    <li>Tài khoản online chưa từng đấu xếp hạng và không có lịch sử Đấu thư bị xoá sau 30 ngày không hoạt động (không đăng nhập, không đấu trận nào).</li>
+    <li>Các tài khoản khác (đã đấu xếp hạng hoặc Đấu thư) được giữ tới khi bạn xoá trong ứng dụng hoặc qua email.</li>
+    <li>Trận Đấu thư đã xong bị xoá 7 ngày sau khi kết thúc; lượt tìm Đấu thư không gặp ai bị bỏ sau 3 ngày; trận Đấu thư đứng yên bị xoá sau tối đa 24 ngày.</li>
+    <li>Phần thưởng mùa xếp hạng chưa nhận bị bỏ sau 90 ngày.</li>
+    <li>Kết quả mọi trận trực tiếp (xếp hạng, đấu nhanh và đấu với bạn) đã đấu vẫn nằm trong lịch sử của đối thủ, nhưng không còn trỏ tới tài khoản nào khi tài khoản của bạn đã bị xoá. Trận Đấu thư theo các thời hạn ở trên.</li>
+  </ul>
+  <p>Các việc dọn dẹp này chạy mỗi ngày một lần trên máy chủ.</p>
+
+  <h2 id="vi-delete">Xoá dữ liệu</h2>
+  <div class="callout">
+    <p><b>Trong ứng dụng:</b> mở Trực tuyến → "Xoá dữ liệu online" → Xoá. Bị xoá khỏi máy chủ ngay: tài khoản (tên, mũ, thứ hạng, điểm trình độ), mã thông báo đẩy, lời mời, phần thưởng, phần thưởng mùa và lượt tìm Đấu thư. Xu và tiến độ trên máy vẫn giữ nguyên.</p>
+  </div>
+  <p><b>Những gì còn lại một thời gian:</b> các trận Đấu thư có bạn vẫn giữ bản ghi (mã, tên tự sinh, mũ của hai bên, các nước đi và điểm). Trận còn đang chạy tiếp tục mà không có bạn: mỗi bước bạn bỏ lỡ hết hạn sau 24 giờ, nên trận kết thúc trong khoảng một tuần, rồi bị xoá 7 ngày sau khi kết thúc; trận đứng yên bị xoá sau tối đa 24 ngày. Kết quả mọi trận trực tiếp (xếp hạng, đấu nhanh và đấu với bạn) vẫn nằm trong lịch sử của đối thủ nhưng không còn trỏ tới tài khoản nào.</p>
+  <p><b>Qua email:</b> nếu bạn không mở được ứng dụng nữa, hãy viết tới <a href="mailto:lehoang10112002@gmail.com">lehoang10112002@gmail.com</a> kèm tên online hiện trên trang Trực tuyến. Chúng tôi xoá tài khoản trong vòng 30 ngày và trả lời khi xong.</p>
+  <p><b>Trên máy:</b> gỡ ứng dụng, hoặc xoá bộ nhớ của nó trong Cài đặt Android.</p>
+
+  <h2>Trẻ em</h2>
+  <p>Blotto không hướng tới trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em. Nếu bạn nghĩ một em nhỏ đã tạo tài khoản online, hãy viết cho chúng tôi để xoá.</p>
+
+  <h2>Thay đổi</h2>
+  <p>Khi chính sách này thay đổi, ngày cập nhật ở đầu trang đổi theo.</p>
+
+  <h2>Liên hệ</h2>
+  <p>Câu hỏi về quyền riêng tư: <a href="mailto:lehoang10112002@gmail.com">lehoang10112002@gmail.com</a></p>
+</article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Le Hoang Games</span>
+    <nav aria-label="Footer">
+      <a href="./">Blotto</a>
+      <a href="mailto:lehoang10112002@gmail.com">lehoang10112002@gmail.com</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
